@@ -17,6 +17,10 @@
 
 ## 交互演示
 
+试一次跨票据复核。先复核 IN-001，再筛选「近似异常」，此时 IN-004 仍待人工复核。回到「全部」重选 IN-001，可以看到这张票的复核记录。规则分类与人工状态分开显示，刷新页面会清空演示记录。
+
+本地验证需要 Chrome 和 Python 的 Playwright 包。执行 `python tests/check_demo.py` 可检查窄屏、筛选、逐票复核和队列切换。
+
 [▶️ 在线体验 Demo](https://cangyuyi.github.io/invoice-risk-review-agent/) · [打开 Demo 源文件](./demo/index.html) · [查看完整实现](https://github.com/cangyuyi/invoice-risk-review-agent)
 
 Demo 支持筛选审核队列、查看规则证据、记录人工复核。页面使用仓库内合成结构化数据，不连接税务平台，不执行真实审批。
